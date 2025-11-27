@@ -1,0 +1,131 @@
+@import url("https://fonts.googleapis.com/css?family=Playfair+Display:900|Raleway:500,700");
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: "Raleway", sans-serif;
+  background-color: #1c1c1c; /* Dark cinema auditorium */
+  color: #e6d7b9; /* Warm goldish text */
+  margin: 0px;
+
+  /* Film reel / movie texture background */
+  background-image: url("../img/film-bg.png"); /* Replace with your cinema-themed image */
+  background-size: 300px;
+  background-position: right top;
+  background-repeat: repeat-y;
+}
+
+h1 {
+  font-family: "Playfair Display", serif;
+  padding: 15px 20px;
+  margin: 0px;
+  color: #e3b04b; /* Gold tone */
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 4px #000;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 1em;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 20px;
+  margin: 0px;
+  color: #f5d7a5;
+}
+
+p {
+  padding: 10px 20px;
+  margin: 0px;
+  line-height: 1.5em;
+  color: #f3e8d1;
+}
+
+table {
+  background-color: #2a2a2a;
+  margin: 10px;
+  padding: 5px;
+  border: 1px solid #e3b04b;
+  border-spacing: 0;
+  border-radius: 5px;
+}
+
+th {
+  text-transform: uppercase;
+  text-align: left;
+  font-size: 0.75em;
+  letter-spacing: 0.2em;
+  padding: 10px;
+  background-color: #e3b04b;
+  color: #1c1c1c;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #3d3d3d;
+}
+
+a {
+  color: #e6d7b9;
+  letter-spacing: 1px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+nav {
+  padding: 0.5em;
+  background-color: #3a0a0a; /* Deep movie-theater red */
+  border-bottom: 3px solid #e3b04b; /* Gold underline */
+}
+
+nav a {
+  text-transform: uppercase;
+  padding: 0.5em 1em;
+  margin-right: 5px;
+  border-radius: 4px;
+}
+
+nav a:hover {
+  color: #1c1c1c;
+  background-color: #e3b04b; /* Gold highlight */
+  transition: 0.3s;
+}
+
+.button {
+  background-color: #e3b04b;
+  color: #1c1c1c;
+  border-color: #e3b04b;
+  border-radius: 300px;
+  transition: 0.3s background-color linear;
+  display: inline-block;
+  padding: 10px 20px;
+  margin-top: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.button:hover {
+  background-color: #f5d48c;
+  transition: 0.1s background-color linear;
+  color: #1c1c1c;
+}
+
+.offer {
+  text-transform: uppercase;
+}
+
+footer {
+  background-color: #3a0a0a;
+  padding: 10px;
+  width: 100%;
+  color: #e6d7b9;
+  text-align: center;
+  border-top: 2px solid #e3b04b;
+  position: fixed;
+  bottom: 0;
+}
